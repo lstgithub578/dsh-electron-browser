@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Electron 浏览器",
+    "description": "让 AI 唤起真实的 Electron（Chromium）窗口并控制网页：打开与导航、读取可交互元素和页面文本、点击、填写表单、按键、滚动、执行页面 JavaScript，以及截取屏幕截图；当前模型支持图片输入时，截图会直接附在对话中查看。使用 electron_browser 与 electron_browser_screenshot 工具。窗口在同一 DSH 配置内共享，插件卸载时关闭；下载和设备权限默认阻止。需在插件目录中安装 Electron 运行时。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

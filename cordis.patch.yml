@@ -1,0 +1,3 @@
+- insert:
+    - id: electron-browser
+      name: dsh-electron-browser

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="ebWindow" x1="8" y1="6" x2="29" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C4C73"/>
+      <stop offset="1" stop-color="#14273E"/>
+    </linearGradient>
+  </defs>
+  <rect x="4.25" y="5.75" width="27.5" height="24.5" rx="5.25" fill="url(#ebWindow)"/>
+  <path d="M4.25 11.5C4.25 8.32436 6.82436 5.75 10 5.75H26C29.1756 5.75 31.75 8.32436 31.75 11.5V11.9H4.25V11.5Z" fill="#496E99"/>
+  <circle cx="8.7" cy="8.85" r="1.05" fill="#FFB454"/>
+  <circle cx="12.2" cy="8.85" r="1.05" fill="#8FD7F5"/>
+  <circle cx="15.7" cy="8.85" r="1.05" fill="#D9E8F7" fill-opacity="0.7"/>
+  <ellipse cx="18" cy="20.25" rx="8.3" ry="3.7" transform="rotate(-27 18 20.25)" stroke="#62D4FF" stroke-width="1.8"/>
+  <ellipse cx="18" cy="20.25" rx="8.3" ry="3.7" transform="rotate(33 18 20.25)" stroke="#62D4FF" stroke-width="1.8" stroke-opacity="0.55"/>
+  <circle cx="18" cy="20.25" r="2.65" fill="#FFB454"/>
+  <circle cx="18" cy="20.25" r="1.1" fill="#FFF2D8"/>
+</svg>

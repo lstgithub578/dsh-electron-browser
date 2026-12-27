@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Electron browser",
+    "description": "Lets the agent launch a real Electron (Chromium) window and control web pages: navigate, inspect visible elements and page text, click, fill forms, press keys, scroll, run page JavaScript, and capture screenshots that are attached to the conversation for viewing when the active model accepts images. Use the electron_browser and electron_browser_screenshot tools. The window is shared within this profile, closes when the plugin unloads, and blocks downloads and device permissions. Requires the Electron runtime in the plugin's node_modules.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,25 @@
+# Dependencies (Electron binary is installed locally via npm)
+node_modules/
+
+# Local scratch, logs, and packaging output
+.scratch/
+.ptc-repl-*.js
+*.tgz
+*.log
+coverage/
+dist/
+
+# Screenshots produced by the plugin (docs/demo.png remains tracked)
+screenshots/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Editors and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
